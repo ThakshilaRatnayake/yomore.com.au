@@ -155,7 +155,6 @@ footer{background:var(--ink);color:var(--cream);padding:30px 5vw 18px;position:r
   .cta-section{padding:34px 5vw!important}
   .cta-section h2{font-size:clamp(24px,6.5vw,36px)!important}
   .cta-section p{font-size:13px!important;margin-bottom:16px!important}
-  .promo-card{max-width:88vw!important;padding:26px 22px!important}
   .tiktok-section{padding:32px 4vw!important;gap:14px!important}
 }
 @media(max-width:520px){
