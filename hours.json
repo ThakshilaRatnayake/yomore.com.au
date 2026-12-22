@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:53:28.437Z",
+  "updated": "2026-12-22T21:19:33.636Z",
   "source": "google",
   "shops": {
     "brunswick": {
@@ -106,10 +106,10 @@
         },
         {
           "day": "Tuesday",
-          "hours": "5:30 – 9:30 pm",
+          "hours": "1 – 9:30 pm",
           "periods": [
             {
-              "open": "17:30",
+              "open": "13:00",
               "close": "21:30",
               "closeDay": 2
             }
