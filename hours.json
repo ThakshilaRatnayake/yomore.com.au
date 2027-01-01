@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:29:44.452Z",
+  "updated": "2027-01-01T22:02:53.189Z",
   "source": "google",
   "shops": {
     "brunswick": {
@@ -117,10 +117,10 @@
         },
         {
           "day": "Wednesday",
-          "hours": "12:30 am – 9:30 pm",
+          "hours": "12 – 9:30 pm",
           "periods": [
             {
-              "open": "00:30",
+              "open": "12:00",
               "close": "21:30",
               "closeDay": 3
             }
@@ -139,10 +139,10 @@
         },
         {
           "day": "Friday",
-          "hours": "12 – 10 pm",
+          "hours": "3 – 10 pm",
           "periods": [
             {
-              "open": "12:00",
+              "open": "15:00",
               "close": "22:00",
               "closeDay": 5
             }
